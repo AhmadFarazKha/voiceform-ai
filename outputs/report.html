@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoiceForm AI - mobile report (synthetic)</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#0f141c;color:#eef2f6;
+margin:0;padding:24px}
+h1{font-size:26px} .sub{color:#aeb9c4;max-width:760px}
+.stats{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0}
+.stat{background:#1a222e;border:1px solid #2b3646;border-radius:14px;
+padding:14px 18px;min-width:150px}
+.stat b{font-size:24px;display:block;color:#4ade80}
+.phones{display:flex;gap:18px;flex-wrap:wrap}
+.phone{width:300px;background:#141b25;border:2px solid #334155;
+border-radius:34px;padding:18px 16px 22px;box-shadow:0 12px 32px #0008}
+.notch{width:110px;height:6px;background:#334155;border-radius:4px;
+margin:0 auto 12px}
+.phone h3{margin:4px 0} .meta{color:#93a4b5;font-size:12px}
+.transcript{background:#0f141c;border-radius:10px;padding:10px;
+font-size:13px;line-height:1.45}
+table{width:100%;border-collapse:collapse;font-size:13px}
+td,th{padding:5px 6px;border-bottom:1px solid #263142;text-align:left}
+.badge{font-size:11px;padding:3px 9px;border-radius:99px;vertical-align:2px}
+.accepted{background:#14532d;color:#86efac}
+.review{background:#713f12;color:#fde68a}
+.reasons{color:#fbbf24;font-size:12px;padding-left:18px}
+section{max-width:860px;margin-top:28px}
+</style></head><body>
+<h1>VoiceForm AI — voice note to validated form</h1>
+<p class="sub">Mobile PWA-style report from a real run on
+<b>seeded synthetic transcripts</b> (English / Roman Urdu / mixed).
+Speech-to-text is upstream; VoiceForm starts from the transcript and
+catches bad forms on the phone, before they reach the office.</p>
+<div class="stats">
+<div class="stat"><b>0.996</b>macro field F1</div>
+<div class="stat"><b>93.7%</b>exact-form rate</div>
+<div class="stat"><b>45/45</b>
+bad forms caught</div>
+<div class="stat"><b>0.10 ms</b>
+per transcript</div>
+<div class="stat"><b>300/300</b>
+offline forms synced in order</div>
+</div>
+<div class="phones"><div class="phone">
+  <div class="notch"></div>
+  <h3>VoiceForm <span class="badge accepted">accepted</span></h3>
+  <p class="meta">VF-0003 · meter_check ·
+  roman_urdu</p>
+  <p class="transcript">“Meter check ki report hai. MTR-4886 wala. Islamabad mein hai. yeh theek chal raha hai. koi masla nahi hai. 71 meter check kiye.”</p>
+  <table><tr><td>asset_id</td><td>MTR-4886</td><td>0.98</td></tr><tr><td>status</td><td>ok</td><td>0.93</td></tr><tr><td>quantity</td><td>71</td><td>0.95</td></tr><tr><td>issue_type</td><td>none</td><td>0.90</td></tr><tr><td>severity</td><td>none</td><td>0.88</td></tr><tr><td>location</td><td>Islamabad</td><td>0.94</td></tr><tr><td>followup_date</td><td>—</td><td>0.00</td></tr><tr><td>person_name</td><td>—</td><td>0.00</td></tr></table>
+  
+</div><div class="phone">
+  <div class="notch"></div>
+  <h3>VoiceForm <span class="badge accepted">accepted</span></h3>
+  <p class="meta">VF-0004 · site_inspection ·
+  mixed</p>
+  <p class="transcript">“Site inspection report. site number 4531. Quetta mein hai. yeh kharab hai. purza toota hua hai. high severity. 81 unit check kiye. kal follow up karna hai.”</p>
+  <table><tr><td>asset_id</td><td>SITE-4531</td><td>0.82</td></tr><tr><td>status</td><td>faulty</td><td>0.93</td></tr><tr><td>quantity</td><td>81</td><td>0.95</td></tr><tr><td>issue_type</td><td>damage</td><td>0.92</td></tr><tr><td>severity</td><td>high</td><td>0.90</td></tr><tr><td>location</td><td>Quetta</td><td>0.94</td></tr><tr><td>followup_date</td><td>2026-12-26</td><td>0.78</td></tr><tr><td>person_name</td><td>—</td><td>0.00</td></tr></table>
+  
+</div><div class="phone">
+  <div class="notch"></div>
+  <h3>VoiceForm <span class="badge review">review</span></h3>
+  <p class="meta">VF-0001 · delivery ·
+  english</p>
+  <p class="transcript">“Delivery report. asset DLV-3734. at North Nazimabad. work is still pending. the delivery delayed by hours. high severity. 13216 boxes. follow up in two weeks. reported by Bilal Hussain.”</p>
+  <table><tr><td>asset_id</td><td>DLV-3734</td><td>0.98</td></tr><tr><td>status</td><td>pending</td><td>0.93</td></tr><tr><td>quantity</td><td>13216</td><td>0.95</td></tr><tr><td>issue_type</td><td>delay</td><td>0.92</td></tr><tr><td>severity</td><td>high</td><td>0.90</td></tr><tr><td>location</td><td>North Nazimabad</td><td>0.94</td></tr><tr><td>followup_date</td><td>2027-01-08</td><td>0.92</td></tr><tr><td>person_name</td><td>Bilal Hussain</td><td>0.94</td></tr></table>
+  <ul class="reasons"><li>impossible quantity 13216 (plausible max 1000)</li></ul>
+</div><div class="phone">
+  <div class="notch"></div>
+  <h3>VoiceForm <span class="badge review">review</span></h3>
+  <p class="meta">VF-0002 · maintenance ·
+  english</p>
+  <p class="transcript">“Maintenance report. asset AST-1911. at Sialkot. the delivery delayed by hours. low severity. thirty parts replaced. follow up tomorrow. reported by Hassan Ali.”</p>
+  <table><tr><td>asset_id</td><td>AST-1911</td><td>0.98</td></tr><tr><td>status</td><td>—</td><td>0.00</td></tr><tr><td>quantity</td><td>30</td><td>0.90</td></tr><tr><td>issue_type</td><td>delay</td><td>0.92</td></tr><tr><td>severity</td><td>low</td><td>0.90</td></tr><tr><td>location</td><td>Sialkot</td><td>0.94</td></tr><tr><td>followup_date</td><td>2026-12-26</td><td>0.78</td></tr><tr><td>person_name</td><td>Hassan Ali</td><td>0.94</td></tr></table>
+  <ul class="reasons"><li>missing mandatory field: status</li></ul>
+</div></div>
+<section><h2>Per-field precision / recall / F1</h2>
+<table><tr><th>Field</th><th>Precision</th><th>Recall</th><th>F1</th></tr>
+<tr><td>asset_id</td><td>1.000</td><td>1.000</td><td>1.000</td></tr><tr><td>status</td><td>1.000</td><td>0.969</td><td>0.984</td></tr><tr><td>quantity</td><td>1.000</td><td>1.000</td><td>1.000</td></tr><tr><td>issue_type</td><td>1.000</td><td>0.983</td><td>0.992</td></tr><tr><td>severity</td><td>1.000</td><td>0.987</td><td>0.993</td></tr><tr><td>location</td><td>1.000</td><td>1.000</td><td>1.000</td></tr><tr><td>followup_date</td><td>0.995</td><td>0.995</td><td>0.995</td></tr><tr><td>person_name</td><td>1.000</td><td>1.000</td><td>1.000</td></tr></table></section>
+<section><h2>Offline queue</h2>
+<p class="sub">Forms captured without signal wait on the phone and sync
+in capture order when connectivity returns. In this run
+25 same-asset status conflicts were flagged
+for a human instead of silently overwriting the earlier report.</p>
+<table><tr><td>1</td><td>queued offline</td><td>syncs in capture order</td></tr><tr><td>2</td><td>queued offline</td><td>syncs in capture order</td></tr><tr><td>3</td><td>queued offline</td><td>syncs in capture order</td></tr></table></section>
+</body></html>

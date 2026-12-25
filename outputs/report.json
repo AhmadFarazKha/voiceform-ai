@@ -1,0 +1,369 @@
+{
+  "project": "VoiceForm AI",
+  "data": "SYNTHETIC seeded transcripts (no real worker/site data); speech-to-text is upstream, input is transcript text",
+  "seed": 20261225,
+  "reference_date": "2026-12-25",
+  "forms": 300,
+  "per_field": {
+    "asset_id": {
+      "tp": 291,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "status": {
+      "tp": 282,
+      "fp": 0,
+      "fn": 9,
+      "precision": 1.0,
+      "recall": 0.9691,
+      "f1": 0.9843
+    },
+    "quantity": {
+      "tp": 242,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "issue_type": {
+      "tp": 295,
+      "fp": 0,
+      "fn": 5,
+      "precision": 1.0,
+      "recall": 0.9833,
+      "f1": 0.9916
+    },
+    "severity": {
+      "tp": 296,
+      "fp": 0,
+      "fn": 4,
+      "precision": 1.0,
+      "recall": 0.9867,
+      "f1": 0.9933
+    },
+    "location": {
+      "tp": 300,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "followup_date": {
+      "tp": 196,
+      "fp": 1,
+      "fn": 1,
+      "precision": 0.9949,
+      "recall": 0.9949,
+      "f1": 0.9949
+    },
+    "person_name": {
+      "tp": 206,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "macro_f1": 0.9955,
+  "exact_forms": 281,
+  "exact_form_rate": 0.9367,
+  "review_queue": {
+    "seeded_bad_forms": 45,
+    "routed_to_review": 49,
+    "accepted": 251,
+    "tp": 45,
+    "fp": 4,
+    "fn": 0,
+    "precision": 0.9184,
+    "recall": 1.0,
+    "f1": 0.9574
+  },
+  "fault_catch_rate": {
+    "conflicting_status": {
+      "forms": 9,
+      "caught": 9,
+      "rate": 1.0
+    },
+    "impossible_quantity": {
+      "forms": 9,
+      "caught": 9,
+      "rate": 1.0
+    },
+    "missing_asset": {
+      "forms": 9,
+      "caught": 9,
+      "rate": 1.0
+    },
+    "missing_status": {
+      "forms": 9,
+      "caught": 9,
+      "rate": 1.0
+    },
+    "past_date": {
+      "forms": 9,
+      "caught": 9,
+      "rate": 1.0
+    }
+  },
+  "language_split": {
+    "english": {
+      "forms": 118,
+      "exact_form_rate": 0.9661,
+      "field_accuracy": 0.9958
+    },
+    "mixed": {
+      "forms": 74,
+      "exact_form_rate": 0.9054,
+      "field_accuracy": 0.9882
+    },
+    "roman_urdu": {
+      "forms": 108,
+      "exact_form_rate": 0.9259,
+      "field_accuracy": 0.9907
+    }
+  },
+  "review_reasons": {
+    "missing mandatory field": 27,
+    "conflicting status statements in transcript": 9,
+    "follow-up date 2026-12-24 is in the past": 7,
+    "issue reported without a severity": 4,
+    "follow-up date 2026-12-22 is in the past": 2,
+    "impossible quantity 13216": 1,
+    "impossible quantity 53027": 1,
+    "impossible quantity 32290": 1,
+    "impossible quantity 45472": 1,
+    "impossible quantity 58016": 1,
+    "impossible quantity 54367": 1,
+    "impossible quantity 8863": 1,
+    "impossible quantity 55895": 1,
+    "impossible quantity 54396": 1
+  },
+  "offline_sync": {
+    "captured": 300,
+    "synced": 300,
+    "pending_after": 0,
+    "order_preserved": true,
+    "conflicts_flagged": 25,
+    "conflict_examples": [
+      {
+        "form_id": "VF-0057",
+        "conflict": "asset MTR-2529 already synced as 'faulty' (VF-0014), this form says 'ok'"
+      },
+      {
+        "form_id": "VF-0058",
+        "conflict": "asset MTR-5650 already synced as 'ok' (VF-0016), this form says 'faulty'"
+      },
+      {
+        "form_id": "VF-0072",
+        "conflict": "asset SITE-5806 already synced as 'pending' (VF-0017), this form says 'ok'"
+      },
+      {
+        "form_id": "VF-0076",
+        "conflict": "asset AST-1963 already synced as 'completed' (VF-0038), this form says 'pending'"
+      },
+      {
+        "form_id": "VF-0110",
+        "conflict": "asset DLV-6080 already synced as 'pending' (VF-0088), this form says 'delivered'"
+      }
+    ]
+  },
+  "ms_per_transcript": 0.099,
+  "samples": {
+    "accepted": [
+      {
+        "form_id": "VF-0003",
+        "report_type": "meter_check",
+        "language": "roman_urdu",
+        "transcript": "Meter check ki report hai. MTR-4886 wala. Islamabad mein hai. yeh theek chal raha hai. koi masla nahi hai. 71 meter check kiye.",
+        "fields": {
+          "asset_id": "MTR-4886",
+          "status": "ok",
+          "quantity": 71,
+          "issue_type": "none",
+          "severity": "none",
+          "location": "Islamabad",
+          "followup_date": null,
+          "person_name": null
+        },
+        "confidence": {
+          "asset_id": 0.98,
+          "status": 0.93,
+          "quantity": 0.95,
+          "issue_type": 0.9,
+          "severity": 0.88,
+          "location": 0.94,
+          "followup_date": 0.0,
+          "person_name": 0.0
+        },
+        "route": "accepted",
+        "reasons": [],
+        "seeded_faults": []
+      },
+      {
+        "form_id": "VF-0004",
+        "report_type": "site_inspection",
+        "language": "mixed",
+        "transcript": "Site inspection report. site number 4531. Quetta mein hai. yeh kharab hai. purza toota hua hai. high severity. 81 unit check kiye. kal follow up karna hai.",
+        "fields": {
+          "asset_id": "SITE-4531",
+          "status": "faulty",
+          "quantity": 81,
+          "issue_type": "damage",
+          "severity": "high",
+          "location": "Quetta",
+          "followup_date": "2026-12-26",
+          "person_name": null
+        },
+        "confidence": {
+          "asset_id": 0.82,
+          "status": 0.93,
+          "quantity": 0.95,
+          "issue_type": 0.92,
+          "severity": 0.9,
+          "location": 0.94,
+          "followup_date": 0.78,
+          "person_name": 0.0
+        },
+        "route": "accepted",
+        "reasons": [],
+        "seeded_faults": []
+      },
+      {
+        "form_id": "VF-0005",
+        "report_type": "site_inspection",
+        "language": "english",
+        "transcript": "Site inspection report. asset SITE-7687. at Karachi. work is still pending. items missing in the carton. medium severity. follow up tomorrow. reported by Bilal Hussain.",
+        "fields": {
+          "asset_id": "SITE-7687",
+          "status": "pending",
+          "quantity": null,
+          "issue_type": "missing_items",
+          "severity": "medium",
+          "location": "Karachi",
+          "followup_date": "2026-12-26",
+          "person_name": "Bilal Hussain"
+        },
+        "confidence": {
+          "asset_id": 0.98,
+          "status": 0.93,
+          "quantity": 0.0,
+          "issue_type": 0.92,
+          "severity": 0.9,
+          "location": 0.94,
+          "followup_date": 0.78,
+          "person_name": 0.94
+        },
+        "route": "accepted",
+        "reasons": [],
+        "seeded_faults": []
+      }
+    ],
+    "review": [
+      {
+        "form_id": "VF-0001",
+        "report_type": "delivery",
+        "language": "english",
+        "transcript": "Delivery report. asset DLV-3734. at North Nazimabad. work is still pending. the delivery delayed by hours. high severity. 13216 boxes. follow up in two weeks. reported by Bilal Hussain.",
+        "fields": {
+          "asset_id": "DLV-3734",
+          "status": "pending",
+          "quantity": 13216,
+          "issue_type": "delay",
+          "severity": "high",
+          "location": "North Nazimabad",
+          "followup_date": "2027-01-08",
+          "person_name": "Bilal Hussain"
+        },
+        "confidence": {
+          "asset_id": 0.98,
+          "status": 0.93,
+          "quantity": 0.95,
+          "issue_type": 0.92,
+          "severity": 0.9,
+          "location": 0.94,
+          "followup_date": 0.92,
+          "person_name": 0.94
+        },
+        "route": "review",
+        "reasons": [
+          "impossible quantity 13216 (plausible max 1000)"
+        ],
+        "seeded_faults": [
+          "impossible_quantity"
+        ]
+      },
+      {
+        "form_id": "VF-0002",
+        "report_type": "maintenance",
+        "language": "english",
+        "transcript": "Maintenance report. asset AST-1911. at Sialkot. the delivery delayed by hours. low severity. thirty parts replaced. follow up tomorrow. reported by Hassan Ali.",
+        "fields": {
+          "asset_id": "AST-1911",
+          "status": null,
+          "quantity": 30,
+          "issue_type": "delay",
+          "severity": "low",
+          "location": "Sialkot",
+          "followup_date": "2026-12-26",
+          "person_name": "Hassan Ali"
+        },
+        "confidence": {
+          "asset_id": 0.98,
+          "status": 0.0,
+          "quantity": 0.9,
+          "issue_type": 0.92,
+          "severity": 0.9,
+          "location": 0.94,
+          "followup_date": 0.78,
+          "person_name": 0.94
+        },
+        "route": "review",
+        "reasons": [
+          "missing mandatory field: status"
+        ],
+        "seeded_faults": [
+          "missing_status"
+        ]
+      },
+      {
+        "form_id": "VF-0007",
+        "report_type": "meter_check",
+        "language": "roman_urdu",
+        "transcript": "Meter check ki report hai. meter number 9514. Rawalpindi mein hai. yeh kharab hai. der ho gayi hai. halka sa masla hai. 53027 meter check kiye. aaj follow up karna hai.",
+        "fields": {
+          "asset_id": "MTR-9514",
+          "status": "faulty",
+          "quantity": 53027,
+          "issue_type": "delay",
+          "severity": "low",
+          "location": "Rawalpindi",
+          "followup_date": "2026-12-25",
+          "person_name": null
+        },
+        "confidence": {
+          "asset_id": 0.82,
+          "status": 0.93,
+          "quantity": 0.95,
+          "issue_type": 0.92,
+          "severity": 0.9,
+          "location": 0.94,
+          "followup_date": 0.88,
+          "person_name": 0.0
+        },
+        "route": "review",
+        "reasons": [
+          "impossible quantity 53027 (plausible max 1000)"
+        ],
+        "seeded_faults": [
+          "impossible_quantity"
+        ]
+      }
+    ]
+  }
+}
