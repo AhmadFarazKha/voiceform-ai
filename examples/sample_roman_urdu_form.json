@@ -1,0 +1,38 @@
+{
+  "fields": {
+    "asset_id": "MTR-2210",
+    "status": "faulty",
+    "quantity": 50,
+    "issue_type": "wiring",
+    "severity": "high",
+    "location": "G-11",
+    "followup_date": "2026-12-26",
+    "person_name": "Bilal Hussain"
+  },
+  "confidence": {
+    "asset_id": 0.98,
+    "status": 0.93,
+    "quantity": 0.9,
+    "issue_type": 0.92,
+    "severity": 0.9,
+    "location": 0.94,
+    "followup_date": 0.78,
+    "person_name": 0.94
+  },
+  "evidence": {
+    "asset_id": "mtr-2210",
+    "status": "kharab hai",
+    "quantity": "pachaas meter check",
+    "issue_type": "bijli ka masla",
+    "severity": "bohat zyada hai",
+    "location": "G-11",
+    "followup_date": "kal/tomorrow",
+    "person_name": "Bilal Hussain"
+  },
+  "flags": [],
+  "language": "roman_urdu",
+  "validation": {
+    "route": "accepted",
+    "reasons": []
+  }
+}

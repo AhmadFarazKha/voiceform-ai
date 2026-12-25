@@ -1,0 +1,38 @@
+{
+  "fields": {
+    "asset_id": "DLV-4821",
+    "status": "delivered",
+    "quantity": 40,
+    "issue_type": "none",
+    "severity": "none",
+    "location": "Gulberg",
+    "followup_date": "2026-12-26",
+    "person_name": "Ahmed Raza"
+  },
+  "confidence": {
+    "asset_id": 0.98,
+    "status": 0.93,
+    "quantity": 0.95,
+    "issue_type": 0.9,
+    "severity": 0.88,
+    "location": 0.94,
+    "followup_date": 0.78,
+    "person_name": 0.94
+  },
+  "evidence": {
+    "asset_id": "dlv-4821",
+    "status": "delivered",
+    "quantity": "40 boxes",
+    "issue_type": "no issue",
+    "severity": "no issue",
+    "location": "Gulberg",
+    "followup_date": "kal/tomorrow",
+    "person_name": "Ahmed Raza"
+  },
+  "flags": [],
+  "language": "english",
+  "validation": {
+    "route": "accepted",
+    "reasons": []
+  }
+}

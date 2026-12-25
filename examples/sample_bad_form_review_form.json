@@ -1,0 +1,38 @@
+{
+  "fields": {
+    "asset_id": null,
+    "status": "delivered",
+    "quantity": 45000,
+    "issue_type": null,
+    "severity": null,
+    "location": "Saddar",
+    "followup_date": "2026-12-24",
+    "person_name": null
+  },
+  "confidence": {
+    "asset_id": 0.0,
+    "status": 0.93,
+    "quantity": 0.95,
+    "issue_type": 0.0,
+    "severity": 0.0,
+    "location": 0.94,
+    "followup_date": 0.9,
+    "person_name": 0.0
+  },
+  "evidence": {
+    "status": "delivered",
+    "quantity": "45000 boxes",
+    "location": "Saddar",
+    "followup_date": "guzra kal/yesterday"
+  },
+  "flags": [],
+  "language": "english",
+  "validation": {
+    "route": "review",
+    "reasons": [
+      "missing mandatory field: asset_id",
+      "impossible quantity 45000 (plausible max 1000)",
+      "follow-up date 2026-12-24 is in the past"
+    ]
+  }
+}
