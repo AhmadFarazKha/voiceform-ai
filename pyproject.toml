@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceform-ai"
+version = "1.0.0"
+description = "Field-worker voice-note transcript (English / Roman Urdu / mixed) to validated structured inspection form: transparent multilingual extraction, per-field confidence, human-review routing for bad forms, offline-first sync queue (synthetic-data evaluation)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Faraz Khan" }]
+dependencies = ["Pillow>=10.0"]
+
+[project.scripts]
+voiceform = "voiceform.cli:main"
+
+[tool.setuptools]
+packages = ["voiceform"]
